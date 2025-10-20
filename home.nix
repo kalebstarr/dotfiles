@@ -63,10 +63,11 @@
 
   programs.git = {
     enable = true;
-    userName = "Kaleb";
-    userEmail = "106469655+kalebstarr@users.noreply.github.com";
-
-    extraConfig = {
+    settings = {
+      user = {
+        name = "Kaleb";
+        email = "106469655+kalebstarr@users.noreply.github.com";
+      };
       core.editor = "vim";
       init.defaultBranch = "main";
     };
