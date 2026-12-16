@@ -1,7 +1,7 @@
 { config, ... }:
 
 let
-  dotfiles = "${config.home.homeDirectory}/.dotfiles";
+  dotfiles = "${config.home.homeDirectory}/dotfiles";
   link = config.lib.file.mkOutOfStoreSymlink;
 in
 {
