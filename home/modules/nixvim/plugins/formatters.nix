@@ -9,6 +9,7 @@
     prettierd
     clang-tools
     google-java-format
+    ols
   ];
 
   programs.nixvim = {
@@ -26,6 +27,7 @@
             css = [ "prettierd" ];
             javascript = [ "prettierd" ];
             zig = [ "zigfmt" ];
+            odin = [ "odinfmt" ];
             go = [ "gofmt" ];
             clojure = [ "cljfmt" ];
             elixir = [ "mix" ];

@@ -19,6 +19,11 @@
         packageFallback = true;
       };
 
+      ols = {
+        enable = true;
+        packageFallback = true;
+      };
+
       ruff = {
         enable = true;
         packageFallback = true;
