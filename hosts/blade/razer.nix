@@ -46,6 +46,7 @@ in
   hardware.nvidia = {
     open = true;
     modesetting.enable = true;
+    dynamicBoost.enable = true;
     powerManagement = {
       enable = true;
       finegrained = true;
@@ -94,7 +95,11 @@ in
   # Firmware for Intel AX210 Wi-Fi/Bluetooth and amdgpu
   hardware.enableRedistributableFirmware = true;
 
-  services.tlp.pd.enable = true;
+  services.tlp = {
+    pd.enable = true;
+    # Let the dGPU power off in the performance profile too (its audio device would block it)
+    settings.RUNTIME_PM_ON_AC = "auto";
+  };
 
   # Keyboard/logo lighting (1532:0270)
   hardware.openrazer = {
