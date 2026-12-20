@@ -94,6 +94,8 @@ in
   # Firmware for Intel AX210 Wi-Fi/Bluetooth and amdgpu
   hardware.enableRedistributableFirmware = true;
 
+  services.tlp.pd.enable = true;
+
   # Keyboard/logo lighting (1532:0270)
   hardware.openrazer = {
     enable = true;
