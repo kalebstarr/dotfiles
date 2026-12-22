@@ -44,6 +44,7 @@
       brave-origin
       obsidian
       discord
+      blender
       proton-vpn
       papirus-folders
 
