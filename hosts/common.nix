@@ -12,11 +12,6 @@
         "nix-command"
         "flakes"
       ];
-      trusted-users = [
-        "root"
-        "kaleb"
-        "@wheel"
-      ];
     };
     gc = {
       automatic = true;
@@ -54,7 +49,6 @@
     shell = pkgs.zsh;
   };
 
-  security.sudo.wheelNeedsPassword = false;
   programs.zsh.enable = true;
 
   programs.nix-ld = {
